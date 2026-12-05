@@ -1,0 +1,43 @@
+/* فونت وزیرمتن از داخل خود افزونه (به CDN نیاز ندارد) */
+@font-face {
+  font-family: "Vazirmatn";
+  src: local("Vazirmatn"),
+       url("chrome-extension://__MSG_@@extension_id__/fonts/Vazirmatn.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* فونت روی همه‌ی متن‌ها، به جز کد و آیکون‌ها تا چیزی خراب نشود */
+html body,
+html body *:not(code):not(pre):not(pre *):not(kbd):not(samp):not(svg):not(svg *)
+  :not(i):not([class*="icon"]):not([class*="Icon"]):not([class*="material-symbols"])
+  :not([class*="material-icons"]):not([data-icon]) {
+  font-family: "Vazirmatn", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
+}
+
+/* راست‌چین فقط برای خود متن، نه کل صفحه:
+   هر پاراگراف جهتش را از اولین حرفش می‌گیرد (فارسی = راست، انگلیسی = چپ) */
+html body :is(p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dd, dt, figcaption, label, textarea, input, [contenteditable="true"]),
+html body [data-hv-rtl] {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* فهرست‌های فارسی: گلوله‌ها سمت راست بیایند */
+html body :is(ul, ol)[dir="rtl"] {
+  padding-right: 1.5em;
+  padding-left: 0;
+}
+
+/* کد همیشه چپ‌به‌راست بماند */
+html body :is(pre, code, kbd, samp) {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  text-align: left !important;
+}
+
+/* فاصله‌ی خطوط کمی بیشتر برای خوانایی فارسی */
+html body :is(p, li)[dir="rtl"] {
+  line-height: 1.9;
+}

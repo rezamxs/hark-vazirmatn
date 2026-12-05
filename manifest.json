@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Hark فارسی – وزیرمتن و راست‌چین",
+  "version": "1.0.0",
+  "description": "متن‌های فارسی سایت Hark را با فونت وزیرمتن و راست‌چین نشان می‌دهد، بدون تغییر چیدمان صفحه.",
+  "content_scripts": [
+    {
+      "matches": ["https://hark.com/*", "https://*.hark.com/*"],
+      "css": ["style.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["fonts/*"],
+      "matches": ["https://hark.com/*", "https://*.hark.com/*"]
+    }
+  ]
+}
