@@ -6,10 +6,6 @@
 
 <p dir="ltr"><em>Browser extension (Manifest V3) for Chrome, Edge, and Brave that renders Persian text on <code>hark.com</code> with a bundled Vazirmatn font and per-block RTL direction while keeping code blocks, icons, and page layout intact.</em></p>
 
-![مقایسهٔ صفحهٔ نمونه قبل و بعد از فعال‌سازی وزیرمتن و راست‌چین شدن متن فارسی](docs/images/before-and-after.png)
-
-*در صفحهٔ نمونه، متن فارسی بعد از فعال‌سازی افزونه راست‌چین می‌شود. متن انگلیسی و دستورهای کد چپ‌چین می‌مانند.*
-
 ## ویژگی‌ها
 
 - **فونت محلی بدون وابستگی به CDN:** فایل `Vazirmatn.woff2` داخل خود افزونه قرار دارد.
